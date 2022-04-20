@@ -32,7 +32,15 @@
 
 **游戏下载**
 
-pcl2：[爱发电](https://afdian.net/p/0164034c016c11ebafcb52540025c377)
+非正版，请支持正版
+
+电脑端
+
+pcl2：[pcl2](https://afdian.net/p/0164034c016c11ebafcb52540025c377)
+
+手机端
+
+[苦力怕论坛](https://klpbbs.com/xz/)
 
 **友情链接**
 
